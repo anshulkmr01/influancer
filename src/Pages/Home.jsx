@@ -38,7 +38,7 @@ function Home() {
         video.pause();
         setIsCinematicVideoPlaying(false);
       }
-    }
+    } 
   };
 
   const testimonials = [
